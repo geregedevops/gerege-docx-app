@@ -2,6 +2,11 @@
 .build/
 build/
 DerivedData/
+xcuserdata/
+*.xcodeproj/xcuserdata/
+*.xcworkspace/xcuserdata/
+*.xcuserstate
+gerege-doc-toolkit/.diagram-cache/
 *.swp
 *.tmp
 *.log
