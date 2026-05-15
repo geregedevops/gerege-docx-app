@@ -1,0 +1,43 @@
+name: GeregeDocX
+options:
+  bundleIdPrefix: mn.gerege
+  deploymentTarget:
+    macOS: "14.0"
+  developmentLanguage: en
+  createIntermediateGroups: true
+
+settings:
+  base:
+    SWIFT_VERSION: "5.9"
+    MACOSX_DEPLOYMENT_TARGET: "14.0"
+    ENABLE_HARDENED_RUNTIME: NO
+    CODE_SIGN_STYLE: Automatic
+    CODE_SIGN_IDENTITY: "-"
+    MARKETING_VERSION: "1.0.0"
+    CURRENT_PROJECT_VERSION: "1"
+    PRODUCT_NAME: GeregeDocX
+    ASSETCATALOG_COMPILER_APPICON_NAME: AppIcon
+    GENERATE_INFOPLIST_FILE: YES
+    INFOPLIST_KEY_CFBundleDisplayName: "Gerege DocX"
+    INFOPLIST_KEY_NSHumanReadableCopyright: "© 2026 Гэрэгэ Системс ХХК"
+    INFOPLIST_KEY_LSApplicationCategoryType: "public.app-category.developer-tools"
+    INFOPLIST_KEY_NSPrincipalClass: "NSApplication"
+
+targets:
+  GeregeDocX:
+    type: application
+    platform: macOS
+    sources:
+      - path: Sources/GeregeDocX
+    settings:
+      PRODUCT_BUNDLE_IDENTIFIER: mn.gerege.docx
+      LD_RUNPATH_SEARCH_PATHS:
+        - "$(inherited)"
+        - "@executable_path/../Frameworks"
+    info:
+      path: Sources/GeregeDocX/Info.plist
+      properties:
+        CFBundleDisplayName: Gerege DocX
+        LSMinimumSystemVersion: "14.0"
+        NSHighResolutionCapable: YES
+        NSPrincipalClass: NSApplication
